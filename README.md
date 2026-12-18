@@ -90,7 +90,7 @@ numbers measure how much work the agent needed, not how good the finished game w
 
 | Tool | Needed for | Check |
 | ---- | ---------- | ----- |
-| [Node.js](https://nodejs.org/) 24+ | running programs in the emulator | `node -v` |
+| [Node.js](https://nodejs.org/) 22+ | running programs in the emulator | `node -v` |
 | Java 8+ | KickAssembler | `java -version` |
 | [KickAssembler](https://theweb.dk/KickAssembler/) (`KickAss.jar`) | building `.asm` → `.prg` | see below |
 | ffmpeg *(optional)* | recording video of a run | `ffmpeg -version` |
@@ -165,7 +165,7 @@ java -jar "$KICKASS_JAR" src/main.asm \
   -o "$PWD/build/main.prg" -odir "$PWD/build" -symbolfile -vicesymbols
 
 # run it: push the joystick right for 30 frames, then show the screen and sprite position
-npx -y -p c64-ready@4.0.0 c64-agent build/main.prg --symbols build/main.sym \
+npx -y -p c64-ready@4.1.0 c64-agent build/main.prg --symbols build/main.sym \
   --frames 60 --at 10:joy2=right --at 40:joy2=none --screen --dump 'd000:2' --screenshot shot.png
 ```
 
@@ -180,8 +180,7 @@ player opens with it running, and reloading the page picks up a new build.
   it in your project's `tools/` folder.
 - **KickAssembler in Claude on the web:** the workspace doesn't have it. Download it
   from theweb.dk and attach `KickAss.jar` (or the zip) to the chat.
-- **c64-ready fails to start:** check `node -v`. c64-ready asks for Node.js 24 or newer.
-  It also runs on Node 22, where npm only prints an engine warning.
+- **c64-ready fails to start:** check `node -v`. c64-ready needs Node.js 22 or newer.
 - **The first run is slow:** `npx` is downloading c64-ready. Later runs start
   immediately. For an always-installed copy, run `npm install -g c64-ready`.
 - **`npx c64-ready build/main.prg` opens a different game:** an old copy of c64-ready is
