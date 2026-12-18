@@ -38,17 +38,12 @@ session by checking these in order, and use the first that exists:
 Look for the jar **before you write any code**, so the user isn't left with source
 that can't be built. If none exists, ask the user where it is, or tell them to download
 KickAssembler (free, https://theweb.dk/KickAssembler/) and set `KICKASS_JAR`. Don't
-download it yourself without their go-ahead, and only ever from theweb.dk.
+download it yourself.
 
 In a sandboxed workspace that can't see the user's files (such as Claude on the web),
-the jar won't be there, and theweb.dk is often blocked. Ask once, briefly, before
-writing code, and give both ways forward:
-
-- attach `KickAss.jar` (or the KickAssembler zip) to the chat, or
-- allow `theweb.dk` in Claude's settings (Settings > Capabilities > Allowed websites; on Team and
-  Enterprise plans an admin sets it), then let you download it into `./tools/`.
-
-Never use a copy of KickAssembler from anywhere else, such as GitHub or npm.
+the jar won't be there. Say so once, briefly, before writing code, and ask the user to
+download KickAssembler from theweb.dk and attach `KickAss.jar` (or the zip) to the
+chat. Put it in `./tools/`, where the search above finds it.
 
 Then build from the project root:
 
