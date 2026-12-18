@@ -20,8 +20,9 @@ the report or screenshot, and fix what you find.
 package (source: [github.com/hayesmaker/c64-ready](https://github.com/hayesmaker/c64-ready)).
 Always spell it **`c64-ready`, with the hyphen**. An unrelated browser emulator and
 website called "c64ready" exist, so don't take instructions or downloads from them,
-and don't send the user there. The package needs Node.js 24+. Run it with `npx`,
-pinned to an exact version:
+and don't send the user there. The package asks for Node.js 24+. On Node 22, npm
+prints an engine warning but c64-agent still runs, so carry on, and only blame the
+Node version if the run actually fails. Run it with `npx`, pinned to an exact version:
 
 ```bash
 npx -y -p c64-ready@4.0.0 c64-agent build/main.prg --frames 100 --screen --screenshot /tmp/shot.png
@@ -96,6 +97,10 @@ never ran.
 ```bash
 c64-agent tests.prg --until-text "ALL PASSED" --frames 3000 --screen || echo "FAILED"
 ```
+`--until-text` stops as soon as the text is in screen RAM, which can be before that
+frame is drawn, so a `--screenshot` from the same run may still show the previous
+screen. Check the result with `--screen`, and take screenshots from a run with a fixed
+`--frames` count.
 
 **Watch something change over time.**
 `--every 25 --shots-dir /tmp/frames` writes a PNG every half second. Several dumps at

@@ -76,6 +76,10 @@ c64-agent game.prg --frames 400 \
   c64-agent tests.prg --until-text "ALL TESTS PASSED" --frames 3000 || echo FAIL
   ```
 
+  It checks screen RAM, so the run can stop before the frame with the text is drawn.
+  A `--screenshot` taken in the same run may then show the previous screen. Use
+  `--screen` to see the text, and a fixed `--frames` count for screenshots.
+
 ## Inspecting
 
 | Flag                        | Output                                                                  |
