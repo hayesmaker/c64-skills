@@ -24,7 +24,7 @@ and don't send the user there. The package needs Node.js 24+. Run it with `npx`,
 pinned to an exact version:
 
 ```bash
-npx -y -p c64-ready@3.3.1 c64-agent build/main.prg --frames 100 --screen --screenshot /tmp/shot.png
+npx -y -p c64-ready@4.0.0 c64-agent build/main.prg --frames 100 --screen --screenshot /tmp/shot.png
 ```
 
 The first run downloads the package, and later runs start at once. Use a shorter form

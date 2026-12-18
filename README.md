@@ -165,7 +165,7 @@ java -jar "$KICKASS_JAR" src/main.asm \
   -o "$PWD/build/main.prg" -odir "$PWD/build" -symbolfile -vicesymbols
 
 # run it: push the joystick right for 30 frames, then show the screen and sprite position
-npx -y -p c64-ready@3.3.1 c64-agent build/main.prg --symbols build/main.sym \
+npx -y -p c64-ready@4.0.0 c64-agent build/main.prg --symbols build/main.sym \
   --frames 60 --at 10:joy2=right --at 40:joy2=none --screen --dump 'd000:2' --screenshot shot.png
 ```
 
