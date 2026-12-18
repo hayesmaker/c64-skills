@@ -45,7 +45,7 @@ the jar won't be there, and theweb.dk is often blocked. Ask once, briefly, befor
 writing code, and give both ways forward:
 
 - attach `KickAss.jar` (or the KickAssembler zip) to the chat, or
-- allow `theweb.dk` in Claude's settings (Settings > Capabilities; on Team and
+- allow `theweb.dk` in Claude's settings (Settings > Capabilities > Allowed websites; on Team and
   Enterprise plans an admin sets it), then let you download it into `./tools/`.
 
 Never use a copy of KickAssembler from anywhere else, such as GitHub or npm.

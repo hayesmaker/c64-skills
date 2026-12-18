@@ -180,7 +180,7 @@ player opens with it running, and reloading the page picks up a new build.
   it in your project's `tools/` folder.
 - **KickAssembler in Claude on the web:** the workspace doesn't have it and usually
   blocks theweb.dk. Attach `KickAss.jar` to the chat, or allow `theweb.dk` under
-  Settings > Capabilities (an admin sets this on Team and Enterprise plans) and let
+  Settings > Capabilities > Allowed websites (an admin sets this on Team and Enterprise plans) and let
   Claude download it.
 - **c64-ready fails to start:** check `node -v`. c64-ready asks for Node.js 24 or newer.
   It also runs on Node 22, where npm only prints an engine warning.
