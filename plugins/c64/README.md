@@ -59,7 +59,12 @@ In Claude Code 2.1.275 or later:
 | ffmpeg *(optional)* | recording video of a run |
 
 Download KickAssembler yourself and point `KICKASS_JAR` at `KickAss.jar`, or put it in
-your project's `tools/` folder. The plugin never downloads it.
+your project's `tools/` folder. The plugin never downloads it without asking you first.
+
+**In Claude on the web,** the workspace has no KickAssembler and usually can't reach
+theweb.dk. Either attach `KickAss.jar` to the chat, or allow `theweb.dk` under
+Settings > Capabilities (on Team and Enterprise plans an admin sets this) and let
+Claude download it. The emulator works there without any setup.
 
 ## What the plugin runs and fetches
 

@@ -178,7 +178,12 @@ player opens with it running, and reloading the page picks up a new build.
 
 - **The agent can't find KickAssembler:** set `KICKASS_JAR` to the full path of `KickAss.jar`, or put
   it in your project's `tools/` folder.
-- **c64-ready fails to start:** check `node -v`. c64-ready needs Node.js 24 or newer.
+- **KickAssembler in Claude on the web:** the workspace doesn't have it and usually
+  blocks theweb.dk. Attach `KickAss.jar` to the chat, or allow `theweb.dk` under
+  Settings > Capabilities (an admin sets this on Team and Enterprise plans) and let
+  Claude download it.
+- **c64-ready fails to start:** check `node -v`. c64-ready asks for Node.js 24 or newer.
+  It also runs on Node 22, where npm only prints an engine warning.
 - **The first run is slow:** `npx` is downloading c64-ready. Later runs start
   immediately. For an always-installed copy, run `npm install -g c64-ready`.
 - **`npx c64-ready build/main.prg` opens a different game:** an old copy of c64-ready is
